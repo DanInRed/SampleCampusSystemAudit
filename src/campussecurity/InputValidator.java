@@ -40,7 +40,7 @@ package campussecurity;
 
                     double value = Double.parseDouble(input);
                     // Logic Exception: Range Check
-                    if (value < 0) {
+                    if (value <= 0) {
                         System.out.println("Error: Financial values cannot be negative.");
                         continue;
                     }
@@ -70,7 +70,7 @@ package campussecurity;
                     int value = Integer.parseInt(input);
                     // Logic Exception: Range Check
                     if (value < 0) {
-                        System.out.println("Error: Financial values cannot be negative.");
+                        System.out.println("Error: Int values cannot be negative.");
                         continue;
                     }
                     return value;
