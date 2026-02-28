@@ -5,7 +5,7 @@ package campussecurity;
  * @author Dash
  */
 
-//check if local file is updated
+//local file did update
 
 //import java.util.Scanner;
 //import java.util.ArrayList;

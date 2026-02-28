@@ -7,7 +7,7 @@
 *.zip
 *.tar.gz
 
-# --- Scripts & Executables (Your request) ---
+# --- Scripts & Executables ---
 *.bat
 *.sh
 *.ps1
@@ -15,16 +15,22 @@
 bin/
 build/
 dist/
-nbproject/private/
 
 # --- NetBeans / IDE Specifics ---
+# Ignore the entire nbproject folder
 nbproject/
+# BUT, explicitly un-ignore these three files so your peers can build the project
+!nbproject/project.xml
+!nbproject/build-impl.xml
+!nbproject/genfiles.properties
+# Re-ignore the private folder so your local paths stay secret
+nbproject/private/
 nbdist/
 nbactions.xml
 nb-configuration.xml
 .netbeans.derby/
 
-# --- OS Specifics (Hidden Junk) ---
+# --- OS Specifics ---
 .DS_Store
 Thumbs.db
 
